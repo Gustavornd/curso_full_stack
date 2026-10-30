@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>Curso de EcmaScript 6.0</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.29/browser.min.js"></script>
+        <script type="text/babel">
+            class Poligono{
+                constructor(lados, altura, largura, nome){
+                    this.lados = lados;
+                    this.altura = altura;
+                    this.largura = largura;
+                    this.nome = nome;
+                }                
+
+                escreverCaracteristicas(){
+                    return `Eu sou um ${this.nome}, tenho ${this.altura} de altura, ${this.largura} de largura e ${this.lados} número de lados`;
+                }
+            }
+
+            class Geometria extends Poligono{
+                constructor(poligono, area){
+                        super(poligono.lados, poligono.altura, poligono.largura, poligono.nome)
+                        this.area = area;
+                }
+
+                escreverGeometria(){
+                    return `${super.escreverCaracteristicas()} E também tenho ${this.area} de área`;
+                }
+            }
+
+            var i = new Poligono(4,"5 cm","5 cm","Quadrado");
+            var quadrado = new Geometria(i , 16);
+            console.log(quadrado.escreverGeometria());
+
+
+        </script>
+    </head>
+    <body>
+    
+    </body>
+</html>
