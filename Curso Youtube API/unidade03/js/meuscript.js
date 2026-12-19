@@ -2,7 +2,7 @@ $(document).ready(function() {
     $.get("", {
             part: '',
             id: '',
-            key: 'AIzaSyB49WfTkgfK2menTbmVCkLG0f9cYWQ9XKU'},
+            key: 'API_KEY'},
             function(data) {
                 console.log(data);
             }
